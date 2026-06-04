@@ -1,0 +1,7 @@
+本版已修复：
+1. 首页 app-config.js 的 emoji 已改为 assets/icons/pastel3d/*.svg 路径。
+2. home-tools.js 已修复为正常项目文件，并支持自动把 svg/png 路径渲染为 <img>。
+3. home-tools.css 已增加马卡龙图标尺寸样式。
+4. index.html 增加了 ?v=pastel3d_fix2，避免浏览器缓存旧 JS/CSS。
+
+如果打开仍显示旧 emoji，请按 Ctrl+F5 强制刷新，或关闭浏览器缓存后重新打开。

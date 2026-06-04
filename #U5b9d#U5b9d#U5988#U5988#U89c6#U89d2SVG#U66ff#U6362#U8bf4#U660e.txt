@@ -1,0 +1,3 @@
+已将宝宝视角、妈妈视角、宝宝发育、妈妈变化，以及1-41周主视觉图标替换为SVG。
+周图标路径：assets/icons/pastel3d/weeks/week-01.svg 至 week-41.svg。
+如打开仍显示旧内容，请按 Ctrl + F5 强制刷新。

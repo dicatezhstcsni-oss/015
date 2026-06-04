@@ -1,0 +1,17 @@
+胎教音乐模块修改说明
+
+1. 新增文件
+- assets/css/prenatal-music.css：宝宝树风格的胎教音乐页面、底部播放器、毛玻璃播放页、旋转光碟样式。
+- assets/js/prenatal-music-config.js：外部音乐资源配置。后期替换音频、封面、分类、标题都改这个文件。
+- assets/js/prenatal-music.js：播放器逻辑，包含播放/暂停、上一首/下一首、拖动进度条、倍速、弹出播放页。
+
+2. 后期替换真实图片
+在 prenatal-music-config.js 中给对应音乐增加：
+cover: 'assets/media/你的图片.jpg'
+
+3. 后期替换音频
+在 prenatal-music-config.js 中修改：
+url: 'assets/media/你的音乐.mp3'
+或 url: 'https://你的稳定外链.mp3'
+
+4. 当前部分“白噪音/讲故事”为占位内容，因为需要你后期补充自有音频或明确授权音频。

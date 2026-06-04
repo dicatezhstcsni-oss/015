@@ -1,0 +1,20 @@
+医院VR导览已重构为“医院独立配置文件模式”。
+
+核心文件：
+assets/js/hospital-vr-config.js
+
+后期新增或修改医院：
+1. 在 assets/media/hospital-vr/hospitals/ 下新增医院文件夹，例如：
+   assets/media/hospital-vr/hospitals/jinan-mch/
+2. 放入该医院自己的院内全景图：
+   entrance.jpg、registration.jpg、ob-clinic.jpg、ultrasound.jpg 等。
+3. 打开 assets/js/hospital-vr-config.js，修改对应医院 layoutScenes 中的：
+   pano：720全景图路径
+   image：详情页图片路径
+   video：路线视频路径
+   hotspot：该医院该场景在当前全景图上的悬浮按钮位置
+4. 当前 showHotspots:false，表示先隐藏悬浮热点。
+   有真实720全景图并设置好位置后，把 showHotspots 改为 true 即可显示。
+
+注意：
+不同医院可以拥有完全不同的院内场景、图片、视频和热点位置，不再共用一套按钮坐标。

@@ -1,0 +1,12 @@
+院内全景热点按钮已隐藏
+
+当前版本：院内全景画面中不再显示“医院主入口、停车场、挂号、产科门诊、超声、抽血、胎心监护室、药房、急诊、产房”等悬浮按钮。
+
+后期替换真实720全景图后，如需把按钮锁定到图中的具体位置：
+1. 打开 assets/css/hospital-vr-tour.css
+2. 搜索“隐藏画面内悬浮场景按钮”
+3. 删除 .hvt-layout-hotspots{display:none!important;}
+4. 打开 assets/js/hospital-vr-tour.js
+5. 搜索 renderLayoutList()，调整 data-layout-index 对应热点的 left/top；或进一步改成 pannellum 的 hotSpots 坐标。
+
+这样可以避免当前占位图阶段按钮漂浮遮挡画面，后期有真实全景图后再精确标点。
